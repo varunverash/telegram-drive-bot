@@ -39,6 +39,7 @@ ALLOWED_TELEGRAM_IDS = {
     556318583,
     5237041275,
     8692999967,
+    4665785368,
     # Add more IDs here later:
     # 123456789,
 }
